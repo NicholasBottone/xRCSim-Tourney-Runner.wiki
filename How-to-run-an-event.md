@@ -16,7 +16,7 @@ pip3 install oauth2client
 
 3. Create a Google Sheet that you have edit access to for storing/sharing tournament data.  You can create as many worksheets/tabs inside of the spreadsheet as you want, but there must be one sheet called "Ranks" and one sheet called "Match Breakdowns".  Decorate/format the sheet as you wish.
 
-4. Create a Google Cloud Platform project and enable both the Google Drive API and Google Sheets API.  Afterwards, click on credentials and create a "Service account".  Name the service account whatever you want.  Skip over step two "Grant this service account access to project" by just pressing continue.  On step three, click "Create Key" and download a JSON key to your computer.  Add this JSON file to the same directory as the JAR.
+4. Create a Google Cloud Platform project and enable both the Google Drive API and Google Sheets API.  Afterwards, click on credentials and create a "Service account".  Name the service account whatever you want.  Take note of the service account's email address: share your original Google Sheet with this email address and provide edit access.  Skip over step two "Grant this service account access to project" by just pressing continue.  On step three, click "Create Key" and download a JSON key to your computer.  Add this JSON file to the same directory as the JAR.
 
 5. Edit both srcPull.py and srcPush.py to include the name of your JSON key file and your Google Sheet.  Replace "KEY_FILE_GOES_HERE.json" with the exact name of your JSON key you just downloaded (be sure to include .JSON).  Replace "SPREADSHEET_NAME_GOES_HERE" with the exact name of your Google Sheet you just created.  Move both PY files to the same directory as the JAR.
 
