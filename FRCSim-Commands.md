@@ -1,5 +1,7 @@
 In the server options of your FRCSim server, you will find an option to set a specific username as an admin user.  After setting your username to this admin user, you gain some superpowers over the server.
 
+As of version 4.7, the admin user will have an "Admin" button in the top right of their screen that they can use to execute these functions by pressing GUI buttons.
+
 All spectator users can run these commands:
 * `/SET TURN_OFF_HUD` - Hides the buttons and default score overlay at the top of the screen.  Makes for a cleaner overall view, especially if this view is going to be livestreamed.
 * `/SET OUTPUT_SCORE_FILES=<directory>` - Saves constantly updating game state TXT files to a particular directory.  Allows you to see detailed score breakdowns and display live game data to your livestream.
