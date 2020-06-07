@@ -4,11 +4,11 @@
 
 1. Ensure that you have the latest version of [Java](https://www.java.com/) and [Python3](https://www.python.org/downloads/) installed.  Afterwards, open a command line and run the following commands (each line separately):
 ```
-python -m pip install --upgrade pip
-pip install gspread
-pip install pandas
-pip install gspread_dataframe
-pip install oauth2client
+python3 -m pip install --upgrade pip
+pip3 install gspread
+pip3 install pandas
+pip3 install gspread_dataframe
+pip3 install oauth2client
 ```
 
 2. Generate a qualification match schedule.  I recommend using [Cheesy Arena by Team 254](https://github.com/Team254/cheesy-arena).  Save the raw schedule file as "schedule.csv" in the same directory as the JAR.
