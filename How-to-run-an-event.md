@@ -11,7 +11,7 @@ pip3 install gspread_dataframe
 pip3 install oauth2client
 ```
 
-2. Generate a qualification match schedule.  I recommend using [Cheesy Arena by Team 254](https://github.com/Team254/cheesy-arena).  Save the raw schedule file as "schedule.csv" in the same directory as the JAR.
+2. Generate a qualification match schedule.  I recommend using [MatchMaker by Idle Loop](https://idleloop.com/matchmaker/download.php) or [Cheesy Arena by Team 254](https://github.com/Team254/cheesy-arena).  Save the raw schedule file as "schedule.csv" in the same directory as the JAR.
     - See [this file](https://github.com/NicholasBottone/FRCSim-Tourney-Runner/blob/master/example%20CSVs/schedule.csv) as an example.
 
 3. Create a Google Sheet that you have edit access to for storing/sharing tournament data.  You can create as many worksheets/tabs inside of the spreadsheet as you want, but there must be one sheet called "Ranks" and one sheet called "Match Breakdowns".  Decorate/format the sheet as you wish.
