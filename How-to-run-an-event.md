@@ -42,7 +42,7 @@ pip3 install oauth2client
 
 3. Create and rearrange GDI+ text sources in your OBS scenes to display live game information.  The text sources must match the exact naming conventions of the script.
     - Text Source Naming Conventions for Sim Data 1:
-      - "Match Timer", "Red Score", "Blue Score", "Red Penalty Points", "Blue Penalty Points", "Red Auto Points", "Blue Auto Points", "Red Teleop Points", "Blue Teleop Points", "Red Endgame Points", "Blue Endgame Points", "Red Power Cells", "Blue Power Cells", "Red OPR", "Blue OPR"
+      - "Match Timer", "Red Score", "Blue Score", "Red Penalty Points", "Blue Penalty Points", "Red Auto Points", "Blue Auto Points", "Red Teleop Points", "Blue Teleop Points", "Red Endgame Points", "Blue Endgame Points", "Red Power Cells", "Blue Power Cells", "Red-OPR", "Blue-OPR"
     - For Sim Data 2-4, simply append a space and the number to the name of the text source.
       - For example for Sim Data 2, a text source should be named "Match Timer 2".
 
