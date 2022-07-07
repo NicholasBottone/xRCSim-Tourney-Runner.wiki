@@ -1,22 +1,20 @@
 ## Setting up for the competition
 
-1. Ensure that you have Git and Node.js (LTS version) installed.
+1. Generate a qualification match schedule. I recommend using [MatchMaker by Idle Loop](https://idleloop.com/matchmaker/download.php) or [Cheesy Arena by Team 254](https://github.com/Team254/cheesy-arena). Save the raw schedule file.
 
-2. Generate a qualification match schedule. I recommend using [MatchMaker by Idle Loop](https://idleloop.com/matchmaker/download.php) or [Cheesy Arena by Team 254](https://github.com/Team254/cheesy-arena). Save the raw schedule file.
+2. Create a Google Sheet that you have edit access to for storing/sharing tournament data.
 
-3. Create a Google Sheet that you have edit access to for storing/sharing tournament data.
+3. Create a Google Cloud Platform project and enable both the Google Drive API and Google Sheets API. Afterwards, click on credentials and create a "Service account". Name the service account whatever you want. Take note of the service account's email address: share your original Google Sheet with this email address and provide edit access. Skip over step two "Grant this service account access to project" by just pressing continue. On step three, click "Create Key" and download a JSON key to your computer.
 
-4. Create a Google Cloud Platform project and enable both the Google Drive API and Google Sheets API. Afterwards, click on credentials and create a "Service account". Name the service account whatever you want. Take note of the service account's email address: share your original Google Sheet with this email address and provide edit access. Skip over step two "Grant this service account access to project" by just pressing continue. On step three, click "Create Key" and download a JSON key to your computer.
+4. Download the latest release or the latest pre-release executable for your operating system. You can find these linked in the [readme](https://github.com/NicholasBottone/xRCSim-Tourney-Runner#readme).
 
-5. Git clone the repository. Run `npm install` in the root directory to install the necessary dependencies.
+5. Copy the file [`.env.example`](https://github.com/NicholasBottone/xRCSim-Tourney-Runner/blob/main/.env.example) and name it `.env`. Put this file in the same directory as your executable. Fill in the necessary environment variables with information about your GCP JSON key and your Sheet. You can find `GOOGLE_SHEET_CLIENT_EMAIL` as `client_email` and `GOOGLE_SHEET_PRIVATE_KEY` as `private_key` in the key JSON. Your `GOOGLE_SHEET_DOC_ID` is the long string of characters from the URL of the Sheet.
 
-6. Copy the file `.env.example` and name it `.env`. Fill in the necessary environment variables with information about your GCP JSON key and your Sheet. You can find GOOGLE_SHEET_CLIENT_EMAIL as client_email and GOOGLE_SHEET_PRIVATE_KEY as private_key in the key JSON. Your GOOGLE_SHEET_DOC_ID is the long string of characters from the URL of the Sheet.
+6. Run the executable (either by double-clicking or by running from the terminal).
 
-7. Run the Tourney Runner by typing `npm start` in the root directory.
+7. Two tabs should automatically be created in the Google Sheet: "Schedule" and "Matches".  Paste your generated match schedule into the "Matches" tab after replacing the numbers with player names. You can create as many worksheets/tabs inside of the spreadsheet as you want as long as you do not modify these two critical tabs. Decorate/format the sheet as you wish. You will likely want to set up formulas in your spreadsheet to calculate rankings and other statistics.
 
-8. Two tabs should automatically be created in the Google Sheet: "Schedule" and "Matches".  Paste your generated match schedule into the "Matches" tab after replacing the numbers with player names. You can create as many worksheets/tabs inside of the spreadsheet as you want as long as you do not modify these two critical tabs. Decorate/format the sheet as you wish. You will likely want to set up formulas in your spreadsheet to calculate rankings and other statistics.
-
-10. Set your xRC Sim game instance to output data files to either the "Data1" or "Data2" subdirectories inside the same directory as cloned project.  Use both directories (one per server) if you are using two servers for your event.
+8. Set your xRC Sim game instance to output data files to either the "Data1" or "Data2" subdirectories inside the same directory as your executable.  Use both directories (one per server) if you are using two servers for your event.
     - Use `/SET OUTPUT_SCORE_FILES=<directory>` as a spectator to set game output score files.
     - As an admin spectator, you can alternatively click the admin menu and then click the output files button to set the directory.
 
