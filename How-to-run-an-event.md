@@ -1,6 +1,4 @@
-# How to run an event
-
-#### Setting up for the competition
+## Setting up for the competition
 
 1. Ensure that you have Git and Node.js (LTS version) installed.
 
@@ -18,11 +16,11 @@
 
 8. Two tabs should automatically be created in the Google Sheet: "Schedule" and "Matches".  Paste your generated match schedule into the "Matches" tab after replacing the numbers with player names. You can create as many worksheets/tabs inside of the spreadsheet as you want as long as you do not modify these two critical tabs. Decorate/format the sheet as you wish. You will likely want to set up formulas in your spreadsheet to calculate rankings and other statistics.
 
-10. Set your xRC Sim game instance to output data files to either the "DataA" or "DataB" subdirectories inside the same directory as your JAR file.  Use both directories (one per server) if you are using two servers for your event.
+10. Set your xRC Sim game instance to output data files to either the "Data1" or "Data2" subdirectories inside the same directory as cloned project.  Use both directories (one per server) if you are using two servers for your event.
     - Use `/SET OUTPUT_SCORE_FILES=<directory>` as a spectator to set game output score files.
     - As an admin spectator, you can alternatively click the admin menu and then click the output files button to set the directory.
 
-#### Setting up OBS
+## Setting up OBS
 
 1. Open [OBS](https://obsproject.com/). Under Tools > Scripts, click the plus icon to add a Lua script. Browse and select "SimSync.lua".
 
@@ -37,6 +35,10 @@
 
 4. Create and rearrange GDI+ text sources for tournament data to be displayed (such as match number). For each statistic you are interested in, create a new text source, enable the "Read from file" option in its properties, and browse to link it with the associated TXT file in the folder "TourneyData".
 
-#### Running a tournament
+## Running a tournament
 
 Follow the CLI tool prompts to run matches and save match data during the tournament.
+
+For best efficiency, run two separate fields (one for odd-numbered matched, the other for even). This way, players can be joining the other server while the previous match is being played, and are ready when it is time for their match.
+
+The CLI tool has a REPL loop that continuously prompts you whether you would like to save the match data on field 1 or field 2 -- you will want to choose these options after the match has finished play (when it is time to put the match in the books). Make sure the match number is accurate -- if it is inaccurate, you should use the "Set match number" option to fix it.
