@@ -1,4 +1,4 @@
-In the server options of your FRCSim server, you will find an option to set a specific username as an admin user.  After setting your username to this admin user, you gain some superpowers over the server.
+In the server options of your xRC Sim server, you will find an option to set a specific username as an admin user.  After setting your username to this admin user, you gain some superpowers over the server.
 
 As of version 4.7, the admin user will have an "Admin" button in the top right of their screen that they can use to execute these functions by pressing GUI buttons.
 
