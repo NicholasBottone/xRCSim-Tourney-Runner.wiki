@@ -13,3 +13,5 @@ If you are hosting a formal or somewhat formal xRC Sim event, I highly recommend
 [Click here for instructions on how to set up the app and run an event.](https://github.com/NicholasBottone/xRCSim-Tourney-Runner/wiki/How-to-run-an-event)
 
 [Click here for instructions on the commands you can use in xRC Sim servers.](https://github.com/NicholasBottone/xRCSim-Tourney-Runner/wiki/xRC-Sim-Commands)
+
+[Click here for instructions on developing locally.](https://github.com/NicholasBottone/xRCSim-Tourney-Runner/wiki/Developing-locally)
