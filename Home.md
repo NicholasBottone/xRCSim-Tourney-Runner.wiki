@@ -1,13 +1,15 @@
-Welcome to the FRCSim Tourney Runner wiki!
+Welcome to the xRC Sim Tourney Runner wiki!
 
-## What is FRCSim Tourney Runner?
+## What is xRC Sim Tourney Runner?
 
-Sim Tourney is a Java app that keeps track of rankings and schedules for FRCSim competitions.  Also includes an [OBS Lua script](https://github.com/NicholasBottone/FRCSim-Tourney-Runner/blob/master/SimSync.lua) for displaying live game data on livestream overlays.
+Sim Tourney is a Node.js app that automates the saving of match results to a Google Sheet. This increases the speed at which rankings can be calculated and events can be run. 
 
-To be used for competitions and tournaments in the Unity-based game [xRC Simulator](http://xrcsimulator.org/).  Used in online [SRC events](https://discord.gg/2sZhVU4).
+There is also an [OBS Lua script](https://github.com/NicholasBottone/xRCSim-Tourney-Runner/blob/main/SimSync.lua) for displaying live game data on livestream overlays.
 
-If you are hosting a formal or somewhat-formal FRCSim event, I highly recommend that you enable "Tournament Mode" in the server options.  This prevents pesky players from resetting the field in the middle of a match.
+To be used for competitions and tournaments in the Unity-based game [xRC Simulator](http://xrcsimulator.org/). Used in online [SRC events](https://secondrobotics.org).
 
-[Click here for instructions on how to run an event.](https://github.com/NicholasBottone/FRCSim-Tourney-Runner/wiki/How-to-run-an-event)
+If you are hosting a formal or somewhat formal xRC Sim event, I highly recommend that you enable "Tournament Mode" in the server options.  This prevents pesky players from resetting the field in the middle of a match.
 
-[Click here for instructions on the commands you can use in FRCSim servers.](https://github.com/NicholasBottone/FRCSim-Tourney-Runner/wiki/FRCSim-Commands)
+[Click here for instructions on how to set up the app and run an event.](https://github.com/NicholasBottone/xRCSim-Tourney-Runner/wiki/How-to-run-an-event)
+
+[Click here for instructions on the commands you can use in xRC Sim servers.](https://github.com/NicholasBottone/xRCSim-Tourney-Runner/wiki/FRCSim-Commands)
