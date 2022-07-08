@@ -8,7 +8,7 @@
 
 4. Download the latest release or the latest pre-release executable for your operating system. You can find these linked in the [readme](https://github.com/NicholasBottone/xRCSim-Tourney-Runner#readme).
 
-5. Copy the file [`.env.example`](https://github.com/NicholasBottone/xRCSim-Tourney-Runner/blob/main/.env.example) and name it `.env`. Put this file in the same directory as your executable. Fill in the necessary environment variables with information about your GCP JSON key and your Sheet. You can find `GOOGLE_SHEET_CLIENT_EMAIL` as `client_email` and `GOOGLE_SHEET_PRIVATE_KEY` as `private_key` in the key JSON. Your `GOOGLE_SHEET_DOC_ID` is the long string of characters from the URL of the Sheet.
+5. Copy the file [`.env.example`](https://github.com/NicholasBottone/xRCSim-Tourney-Runner/blob/main/.env.example) and name it `.env`. Put this file in the same directory as your executable. Fill in the necessary environment variables with information about your GCP JSON key and your Google Sheet. You can find `GOOGLE_SHEET_CLIENT_EMAIL` as `client_email` and `GOOGLE_SHEET_PRIVATE_KEY` as `private_key` in the key JSON. Your `GOOGLE_SHEET_DOC_ID` is the long string of characters from the URL of the Google Sheet.
 
 6. Run the executable (either by double-clicking or by running from the terminal).
 
